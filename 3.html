@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thư viện ảnh tương tác và dễ truy cập</title>
+  <link rel="stylesheet" href="3.css">
+</head>
+<body onload="initGallery()">
+  <header>
+    <h1>Thư viện ảnh thiên nhiên</h1>
+    <p id="instructions">Di chuột qua hoặc dùng phím Tab để xem trước hình ảnh.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="preview-heading">
+      <h2 id="preview-heading">Khung xem trước</h2>
+      <div id="image" role="img" aria-label="Di chuột qua hoặc chọn một hình ảnh bên dưới để hiển thị tại đây.">
+        <span id="image-caption">Di chuột qua hoặc chọn một hình ảnh bên dưới để hiển thị tại đây.</span>
+      </div>
+    </section>
+
+    <section aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">Bộ sưu tập (6 ảnh)</h2>
+      <div class="gallery">
+        <img
+          class="preview"
+          src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
+          alt="Thung lũng Yosemite với dòng sông uốn lượn và vách đá granite dưới bầu trời xanh"
+          onmouseover="upDate(this)"
+          onmouseleave="unDo()"
+          onfocus="upDate(this)"
+          onblur="unDo()">
+
+        <img
+          class="preview"
+          src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=80"
+          alt="Ánh nắng bình minh chiếu qua đỉnh núi và rừng thông phủ sương mù"
+          onmouseover="upDate(this)"
+          onmouseleave="unDo()"
+          onfocus="upDate(this)"
+          onblur="unDo()">
+
+        <img
+          class="preview"
+          src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+          alt="Bãi biển cát trắng với những con sóng xanh ngọc vỗ nhẹ vào bờ"
+          onmouseover="upDate(this)"
+          onmouseleave="unDo()"
+          onfocus="upDate(this)"
+          onblur="unDo()">
+
+        <img
+          class="preview"
+          src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80"
+          alt="Con đường mòn xuyên qua khu rừng rậm với tia nắng len lỏi qua tán lá"
+          onmouseover="upDate(this)"
+          onmouseleave="unDo()"
+          onfocus="upDate(this)"
+          onblur="unDo()">
+
+        <img
+          class="preview"
+          src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80"
+          alt="Dãy núi tuyết phản chiếu ánh sao đêm trên bầu trời quang đãng"
+          onmouseover="upDate(this)"
+          onmouseleave="unDo()"
+          onfocus="upDate(this)"
+          onblur="unDo()">
+
+        <img
+          class="preview"
+          src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80"
+          alt="Đồi núi xanh mướt chìm trong lớp sương sớm bình yên"
+          onmouseover="upDate(this)"
+          onmouseleave="unDo()"
+          onfocus="upDate(this)"
+          onblur="unDo()">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Dự án cuối khóa — HTML5, CSS3 &amp; Khả năng truy cập (Accessibility)</p>
+  </footer>
+
+  <script src="3.js"></script>
+</body>
+</html>
